@@ -1,18 +1,20 @@
 import type { Metadata } from 'next';
-import { BuyerLanding } from '@/components/sections/buyer-landing/buyer-landing';
+import { NoelHero } from '@/components/sections/noel-hero';
 
 export const metadata: Metadata = {
-  title: 'iClose - Dubai Real Estate No Commission | Buy Property with 100% Cashback',
+  title: 'Noel — The social network for real estate',
   description:
-    'Buy Dubai real estate with zero commission. iClose offers 100% cashback on all agent fees for UAE property buyers. Off-plan and ready properties across Dubai, Abu Dhabi, and the UAE.',
-  keywords: 'Dubai real estate, no commission, real estate agent Dubai, property buying Dubai, zero commission property, cashback real estate, buy property UAE',
+    'Noel is the social media app for properties. Follow homes you love, share your listings, and discover your next place through the people you trust. Download for iOS and Android.',
+  keywords:
+    'Noel, property social media, real estate app, property app, social network real estate, discover homes, property feed',
   openGraph: {
-    title: 'iClose - Dubai Real Estate with Zero Commission',
-    description: 'Get 100% cashback on agent commission when buying property in Dubai and UAE',
+    title: 'Noel — Where properties get social',
+    description:
+      'The social media app for properties. Download Noel on the App Store and Google Play.',
     type: 'website',
   },
 };
 
 export default function HomePage() {
-  return <BuyerLanding />;
+  return <NoelHero />;
 }
